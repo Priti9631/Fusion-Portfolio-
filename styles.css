@@ -1,0 +1,114 @@
+/* General */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.section-title {
+  font-weight: bold;
+  color: #1a1a2e;
+}
+
+/* Home Section */
+#home {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: white;
+}
+
+.intro-text {
+  font-size: 1.8rem;
+  color: #f9ca24;
+  margin-bottom: 10px;
+}
+
+.name-text {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.role-text {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #00d4ff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.role-text:hover {
+  color: #ff6f61;
+  transform: scale(1.1);
+}
+
+/* Resume Button */
+.resume-btn {
+  background: linear-gradient(135deg, #00d4ff, #0077ff);
+  border: none;
+  padding: 12px 35px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 40px;
+  color: #fff;
+  letter-spacing: 1px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.resume-btn:hover {
+  background: linear-gradient(135deg, #ff6f61, #ff2e63);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.resume-btn:active {
+  transform: translateY(2px) scale(0.98);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Social Links */
+.social-links {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.social-icon {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.linkedin {
+  background: #0077b5;
+  color: #fff;
+}
+
+.github {
+  background: #24292e;
+  color: #fff;
+}
+
+.social-icon:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
+
+/* Project Cards */
+.project-card {
+  transition: all 0.3s ease;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
